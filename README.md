@@ -1,54 +1,100 @@
 # CommunityConnect
 
-CommunityConnect is a comprehensive Household Services Application designed to connect users with local service providers for various tasks such as cleaning, repairs, and maintenance. The platform ensures seamless service booking, job tracking, secure payments, and real-time status updates.
+CommunityConnect is a comprehensive Household Services Application designed to connect users with trusted local service providers for household tasks such as cleaning, plumbing, electrical repairs, maintenance, and other daily services. The platform provides seamless service booking, worker management, secure authentication, job tracking, issue reporting, and real-time status updates.
 
-## Features
+The application focuses on improving convenience for users while creating employment opportunities for skilled workers through a reliable digital platform.
 
-- **User Registration & Authentication**: Secure sign-up and login for users and service providers.
-- **Service Requests**: Users can request household services and receive matched professionals.
-- **Worker Applications**: Service providers can register, create profiles, and accept jobs.
-- **Job Tracking**: Users can track the status of their service requests.
-- **Issue Reporting**: Users can report issues and view status updates.
-- **Ratings & Reviews**: Users can provide feedback on completed services.
-- **Secure Payments**: Integrated payment processing for hassle-free transactions.
+---
 
-## Technology Stack
+# Features
 
-- **Frontend**: Java (Android Studio)
-- **Backend**: Firebase Firestore
-- **Version Control**: Git & GitHub
+## User Features
+- User Registration & Login
+- Secure Firebase Authentication
+- Service Booking System
+- Real-Time Job Tracking
+- Worker Ratings & Reviews
+- Issue Reporting & Complaint Management
+- Booking History
+- Profile Management
+- Real-Time Status Updates
 
-## Installation & Setup
+## Worker Features
+- Worker Registration
+- Worker Profile Creation
+- Job Acceptance & Rejection
+- Availability Management
+- Earnings Tracking
+- Service Status Updates
 
-1. Clone the repository:
-   ```sh
-   git clone https://github.com/YOUR-USERNAME/CommunityConnect.git
-   ```
-2. Open the project in **Android Studio**.
-3. Configure Firebase Firestore and Authentication in your Firebase Console.
-4. Build and run the application on an Android device or emulator.
+## Admin Features (Planned)
+- User Management Dashboard
+- Worker Verification
+- Complaint Monitoring
+- Analytics & Reports
+- Service Management
 
-## Contribution Guidelines
+---
 
-1. Fork the repository and create a new branch for your feature.
-2. Commit your changes with clear messages:
-   ```sh
-   git commit -m "Added new feature"
-   ```
-3. Push your changes and create a Pull Request.
-4. Wait for code review and approval before merging.
+# Technology Stack
 
-## Team Collaboration
+## Frontend
+- Java
+- Android Studio
+- XML UI Design
 
-- **Main Branch**: The stable production version.
-- **Feature Branches**: New features and fixes are developed in separate branches.
-- **Pull Requests**: Used for reviewing and merging changes.
+## Backend
+- Firebase Firestore
+- Firebase Authentication
+- Firebase Realtime Database
 
-## License
+## Tools & Technologies
+- Git
+- GitHub
+- Firebase Console
+- Android Emulator
 
-This project is licensed under the **MIT License**.
+---
 
-## Contact
+# Project Architecture
 
-For any queries or suggestions, feel free to open an issue or contact us at **communityconnect@support.com**.
+CommunityConnect follows a modular architecture for better scalability and maintainability.
 
+- Authentication Module
+- User Management Module
+- Service Booking Module
+- Worker Dashboard Module
+- Complaint Management Module
+- Notification System
+- Payment Integration Module
+
+This architecture helps in maintaining clean code structure and easier feature expansion.
+
+---
+
+# Application Workflow
+
+1. User registers/login into the application.
+2. User selects a required household service.
+3. Service request is sent to available workers.
+4. Worker accepts the request.
+5. User tracks service progress in real time.
+6. Payment is completed after service completion.
+7. User provides rating and review.
+
+---
+
+# Installation & Setup
+
+## Prerequisites
+- Android Studio
+- Firebase Account
+- Android Device or Emulator
+- Git Installed
+
+---
+
+## Clone Repository
+
+```sh
+git clone https://github.com/YOUR-USERNAME/CommunityConnect.git
